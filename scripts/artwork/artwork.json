@@ -1,0 +1,41 @@
+{
+  "title": "Genomics Notebook",
+  "eyebrow": "Concept notebook",
+  "subtitle": [
+    "A public project brief.",
+    "No sequencing data included."
+  ],
+  "status": "Concept only \u00b7 No runnable implementation",
+  "motif": "dna",
+  "accent": "#825273",
+  "footer": "open-source-genome",
+  "overview_title": "The proposed workflow",
+  "overview_subtitle": "A map of the design questions, not a claim that these components are implemented.",
+  "nodes": [
+    {
+      "icon": "layers",
+      "title": "Define the workflow",
+      "lines": [
+        "References and quality gates.",
+        "Planning only."
+      ]
+    },
+    {
+      "icon": "scope",
+      "title": "Review privacy",
+      "lines": [
+        "Individual and family risks.",
+        "Separate release decision."
+      ]
+    },
+    {
+      "icon": "library",
+      "title": "Document provenance",
+      "lines": [
+        "Versions and reproducibility.",
+        "No sequence data here."
+      ]
+    }
+  ],
+  "caveat": "Planning illustration. No implementation, performance result or security guarantee is implied."
+}

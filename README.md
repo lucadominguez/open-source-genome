@@ -1,55 +1,48 @@
-# Open-Source Genome
+<p align="center"><img src="assets/presentation/banner.png" alt="Genomics Notebook: concept notebook" width="900"></p>
 
-**My personal genome — publicly available, annotated, and analyzed**
+# Genomics Notebook
 
-I've sequenced my genome and I'm putting it online. Raw data, variant calls, annotations, and analysis pipelines — all open source. Because your genetic data shouldn't belong to 23andMe.
+A planning repository for reproducible personal-genomics workflows and their privacy implications.
 
-## What's Here (planned)
+**Status: concept only.** This repository is a project brief, not an available
+product. Proposed components below are not implemented features.
 
-- **Raw sequencing data** — FASTQ files from whole-genome sequencing
-- **Aligned reads** — BAM files aligned to GRCh38
-- **Variant calls** — VCF with SNPs, indels, structural variants
-- **Annotations** — ClinVar, dbSNP, gnomAD population frequencies
-- **Polygenic risk scores** — calculated for relevant traits
-- **Pharmacogenomics** — drug metabolism variants (CYP450, etc.)
-- **Analysis notebooks** — Jupyter notebooks reproducing every calculation
+![Proposed workflow and its unresolved design questions](assets/presentation/overview.png)
 
-## Privacy Considerations
+*Conceptual illustration. [Editable artwork and render instructions](scripts/artwork/README.md).*
 
-Yes, I know what I'm doing. Benefits of open-sourcing:
-- Contribute to population genomics research
-- Enable independent analysis and verification
-- Normalize genetic data ownership
-- Practical demonstration of genomic privacy realities
+## What is here
 
-## Planned Features
+A project brief and artwork. There are no FASTQ, BAM or VCF files, individual
+variant results, risk scores or executable analysis notebooks in the tracked
+repository. This page does not establish that sequencing has been completed.
 
-- **Interactive genome browser** — explore variants by gene, trait, or chromosome
-- **Automated re-analysis** — CI pipeline that re-annotates when databases update
-- **Trait reports** — auto-generated reports on known genotype-phenotype associations
-- **API** — programmatic access to variant data
+## Proposed workflow
 
-## Tech Stack (planned)
+The original brief considers read alignment, variant calling, annotation and
+reproducible analysis notebooks. Those stages would require explicit reference
+versions, quality checks, provenance and interpretation limits. They are not
+implemented here.
 
-- Python (bioinformatics pipeline)
-- Nextflow or Snakemake (workflow orchestration)
-- Jupyter notebooks (analysis)
-- IGV.js (genome browser)
-- AWS S3 or similar for raw data hosting
+## Privacy comes before publication
 
-## Status
+Genetic data can identify a person and reveal information about relatives.
+Removing a name does not reliably anonymize a genome, and publishing data can
+be difficult to reverse. Legal protections vary by jurisdiction and insurance
+type; a short README cannot settle those questions.
 
-🚧 Sequencing ordered. Pipeline development in progress.
+No personal sequence data is being added as part of this presentation. Any
+future data release needs a separate, informed decision. Public examples should
+prefer synthetic or appropriately licensed reference data, clearly labeled.
 
-## Required Reading
+## Useful feedback
 
-Before you open your own genome:
-- Understand GINA protections (and their limits)
-- Consider implications for family members who share your variants
-- Read about the history of genetic discrimination
-- Make an informed choice — this isn't for everyone
+Reproducibility requirements, privacy threat models and references to established
+workflows are welcome. Do not put personal variants or sequence files in an
+issue or pull request.
 
-## License
+## License notes
 
-Data: CC0 (public domain dedication)
-Code: MIT
+The original brief specifies MIT for code and CC0 for data. There is currently
+no sequence dataset to which a public-data release can be verified. Third-party
+data and tools retain their own terms.
